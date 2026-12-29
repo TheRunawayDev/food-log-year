@@ -26,6 +26,10 @@ This is an independent project. It is not made, approved or supported by Lose It
 
 The figures come from what you logged and are for interest only. They are not medical or dietary advice.
 
+## Licence
+
+Copyright 2026 TheRunawayDev. Free to use, change and share for any non-commercial purpose, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may not sell it or use it commercially.
+
 ## Font
 
-The page includes the Archivo typeface, copyright 2020 The Archivo Project Authors, under the [SIL Open Font License 1.1](font/Archivo-OFL.txt).
+The page includes the Archivo typeface, copyright 2020 The Archivo Project Authors, which has its own licence, the [SIL Open Font License 1.1](font/Archivo-OFL.txt).
