@@ -28,4 +28,4 @@ The figures come from what you logged and are for interest only. They are not me
 
 ## Font
 
-The page includes the Archivo typeface, copyright 2020 The Archivo Project Authors, under the [SIL Open Font License 1.1](FONT-LICENSE.txt).
+The page includes the Archivo typeface, copyright 2020 The Archivo Project Authors, under the [SIL Open Font License 1.1](font/Archivo-OFL.txt).
